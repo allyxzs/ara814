@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara814
+          python -m unittest discover -s tests -v
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          ./bin/ara814 demo
+          ./bin/ara814 poster "A tipografia respira" --subtitulo "Fontes, lettering e pôsteres tipográficos compostos na grade, sem sair da sua máquina." --saida /tmp/poster-814.svg
+          ./bin/ara814 grafico /tmp/grafico-814.svg
+          diff assets/grafico.svg /tmp/grafico-814.svg

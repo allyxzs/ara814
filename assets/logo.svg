@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
+<rect x="4" y="4" width="88" height="88" rx="8" fill="#3d2c19"/>
+<rect x="12" y="12" width="72" height="72" rx="4" fill="#2a1d0f"/>
+<g font-family="Georgia, serif" font-weight="bold" text-anchor="middle">
+<rect x="17" y="17" width="28" height="28" rx="3" fill="#c8432b"/>
+<text x="31" y="39" font-size="21" fill="#fff4e0">A</text>
+<rect x="51" y="17" width="28" height="28" rx="3" fill="#706c64"/>
+<text x="65" y="39" font-size="21" fill="#191713">a</text>
+<rect x="17" y="51" width="28" height="28" rx="3" fill="#706c64"/>
+<text x="31" y="73" font-size="21" fill="#191713">T</text>
+<rect x="51" y="51" width="28" height="28" rx="3" fill="#8f8c84"/>
+<text x="65" y="73" font-size="21" fill="#191713">814</text>
+</g></svg>

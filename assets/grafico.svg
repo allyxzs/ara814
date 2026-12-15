@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" viewBox="0 0 820 520" role="img">
+<rect width="820" height="520" fill="#23201d"/>
+<text x="48" y="52" font-family="Georgia, serif" font-size="26" fill="#f3ead8">Escala modular · base 16 px · maior terça 1,25</text>
+<text x="48" y="80" font-family="monospace" font-size="13" fill="#b9ab8f">ARA 814 Tipografia Criativa — cada degrau é o anterior × 1,25</text>
+<text x="48" y="167" font-family="Georgia, serif" font-weight="bold" font-size="61.0" fill="#f3ead8">Aa</text>
+<rect x="190" y="124" width="195.3" height="14" fill="#c8432b"/>
+<text x="190" y="160" font-family="monospace" font-size="13" fill="#b9ab8f">herói · passo +6 · 61.04 px · 3.815 rem</text>
+<text x="48" y="201" font-family="Georgia, serif" font-weight="bold" font-size="48.8" fill="#f3ead8">Aa</text>
+<rect x="190" y="168" width="156.3" height="14" fill="#c8432b"/>
+<text x="190" y="204" font-family="monospace" font-size="13" fill="#b9ab8f">display · passo +5 · 48.83 px · 3.052 rem</text>
+<text x="48" y="237" font-family="Georgia, serif" font-weight="bold" font-size="39.1" fill="#f3ead8">Aa</text>
+<rect x="190" y="212" width="125.0" height="14" fill="#c8432b"/>
+<text x="190" y="248" font-family="monospace" font-size="13" fill="#b9ab8f">título 1 · passo +4 · 39.06 px · 2.441 rem</text>
+<text x="48" y="275" font-family="Georgia, serif" font-weight="bold" font-size="31.2" fill="#f3ead8">Aa</text>
+<rect x="190" y="256" width="100.0" height="14" fill="#c8432b"/>
+<text x="190" y="292" font-family="monospace" font-size="13" fill="#b9ab8f">título 2 · passo +3 · 31.25 px · 1.953 rem</text>
+<text x="48" y="314" font-family="Georgia, serif" font-weight="bold" font-size="25.0" fill="#f3ead8">Aa</text>
+<rect x="190" y="300" width="80.0" height="14" fill="#c8432b"/>
+<text x="190" y="336" font-family="monospace" font-size="13" fill="#b9ab8f">título 3 · passo +2 · 25.00 px · 1.562 rem</text>
+<text x="48" y="354" font-family="Georgia, serif" font-weight="bold" font-size="20.0" fill="#f3ead8">Aa</text>
+<rect x="190" y="344" width="64.0" height="14" fill="#c8432b"/>
+<text x="190" y="380" font-family="monospace" font-size="13" fill="#b9ab8f">subtítulo · passo +1 · 20.00 px · 1.250 rem</text>
+<text x="48" y="395" font-family="Georgia, serif" font-weight="bold" font-size="16.0" fill="#f3ead8">Aa</text>
+<rect x="190" y="388" width="51.2" height="14" fill="#c8432b"/>
+<text x="190" y="424" font-family="monospace" font-size="13" fill="#b9ab8f">corpo · passo +0 · 16.00 px · 1.000 rem</text>
+<text x="48" y="436" font-family="Georgia, serif" font-weight="bold" font-size="12.8" fill="#f3ead8">Aa</text>
+<rect x="190" y="432" width="41.0" height="14" fill="#c8432b"/>
+<text x="190" y="468" font-family="monospace" font-size="13" fill="#b9ab8f">legenda · passo -1 · 12.80 px · 0.800 rem</text>
+<text x="48" y="478" font-family="Georgia, serif" font-weight="bold" font-size="10.2" fill="#f3ead8">Aa</text>
+<rect x="190" y="476" width="32.8" height="14" fill="#c8432b"/>
+<text x="190" y="512" font-family="monospace" font-size="13" fill="#b9ab8f">nota · passo -2 · 10.24 px · 0.640 rem</text>
+</svg>
